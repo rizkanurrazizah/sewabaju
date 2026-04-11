@@ -1,0 +1,20 @@
+body {
+    background-color: #f3f4f6;
+    font-family: Arial, sans-serif;
+}
+
+.judul {
+    color: #1e40af;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.gambar {
+    width: 150px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.box {
+    text-align: center;
+}

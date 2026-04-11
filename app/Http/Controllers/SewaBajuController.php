@@ -13,17 +13,20 @@ class SewaBajuController extends Controller
             [
                 'nama' => 'Dress Pesta',
                 'ukuran' => 'M',
-                'harga' => 150000
+                'harga' => 150000,
+                'gambar' => 'dress.jpg'
             ],
             [
                 'nama' => 'Kebaya Modern',
                 'ukuran' => 'S',
-                'harga' => 200000
+                'harga' => 200000,
+                'gambar' => 'kebaya.jpg'
             ],
             [
                 'nama' => 'Jas Pria',
                 'ukuran' => 'L',
-                'harga' => 180000
+                'harga' => 180000,
+                'gambar' => 'jas.jpg'
             ]
         ];
     }
